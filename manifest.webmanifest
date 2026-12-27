@@ -1,10 +1,12 @@
 {
-  "name": "Shadow City: The Last Witness",
-  "short_name": "Shadow City",
+  "name": "SHADOW CITY: THE LAST WITNESS",
+  "short_name": "SHADOW CITY",
+  "description": "A cinematic open-world mystery game prototype.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#080e19",
-  "theme_color": "#080e19",
   "orientation": "landscape",
+  "background_color": "#080d16",
+  "theme_color": "#080d16",
   "icons": []
 }

@@ -1,62 +1,32 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#080e19">
-<title>SHADOW CITY — The Last Witness</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#080d16">
+  <meta name="description" content="SHADOW CITY: THE LAST WITNESS — a cinematic open-world mystery prototype.">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <title>SHADOW CITY — THE LAST WITNESS</title>
 </head>
 <body>
-<div id="game">
-  <header>
-    <div><div class="eyebrow">OPEN WORLD · CRIME THRILLER</div><h1>SHADOW CITY</h1><div class="sub">THE LAST WITNESS · PROTOTYPE 0.1</div></div>
-    <div class="level">LEVEL 01<br><b>ALEX CROSS</b></div>
-  </header>
-  <section class="stats">
-    <div><small>HEALTH</small><b id="health">100</b></div>
-    <div><small>CASH</small><b id="cash">$2,500</b></div>
-    <div><small>EVIDENCE</small><b id="evidence">0/3</b></div>
-    <div><small>WANTED</small><b id="wanted">☆☆☆☆☆</b></div>
-  </section>
-  <main>
-    <div id="scene-wrap">
-      <div id="scene"></div>
-      <div class="location" id="location">NIGHTFALL · DOWNTOWN</div>
-      <div class="clock">23:48</div>
-      <div class="scene-hint" id="sceneHint">Explore and find the glowing clues</div>
-    </div>
-    <section class="mission">
-      <small>ACTIVE OBJECTIVE</small>
-      <b id="objective">INVESTIGATE THE CRIME SCENE</b>
-      <p id="missionText">Find three pieces of evidence scattered across the district.</p>
-      <div class="progress"><span id="progress"></span></div>
-    </section>
-    <section class="controls">
+  <div id="loading"><div class="loading-mark">SC</div><div class="loading-title">SHADOW CITY</div><div class="loading-sub">THE LAST WITNESS · BUILD 0.2</div><div class="loading-bar"><i></i></div><small>Generating the city…</small></div>
+  <div id="game">
+    <div class="topbar"><div class="brand"><b>SHADOW CITY</b><span>THE LAST WITNESS</span></div><div class="mission"><small>ACTIVE INVESTIGATION</small><strong id="objective">Find the first evidence marker</strong></div><div class="chapter">CHAPTER 01 <b>·</b>  THE ARRIVAL</div></div>
+    <div class="left-hud"><div class="location">⌖ <span id="district">DOWNTOWN · SECTOR 04</span></div><div class="status"><i></i> CITY NETWORK ONLINE</div></div>
+    <div class="right-hud"><div class="mode" id="mode-label">THIRD PERSON</div><div class="speed" id="speed">0 <small>KM/H</small></div></div>
+    <div id="toast">Investigation started</div>
+    <div class="crosshair" id="crosshair">+</div>
+    <div class="bottom-hud"><div class="hint">WASD / ARROWS · MOVE &nbsp; SHIFT · SPRINT &nbsp; V · CAMERA</div><div class="progress"><span id="progress">EVIDENCE 0 / 3</span><div><i id="progressbar"></i></div></div></div>
+    <div class="mobile-controls">
       <div class="pad">
-        <button data-dir="up" aria-label="Move forward">▲</button>
-        <button data-dir="left" aria-label="Move left">◀</button>
-        <button data-dir="down" aria-label="Move backward">▼</button>
-        <button data-dir="right" aria-label="Move right">▶</button>
+        <button data-move="forward">▲</button>
+        <div><button data-move="left">◀</button><button data-move="back">▼</button><button data-move="right">▶</button></div>
       </div>
-      <div class="actions">
-        <button class="primary" id="interact">INVESTIGATE</button>
-        <button id="vehicle">ENTER VEHICLE</button>
-        <button id="sprint">SPRINT: OFF</button>
-      </div>
-    </section>
-    <section class="tools">
-      <button id="map">MAP</button><button id="bag">EVIDENCE BAG</button><button id="case">CASE FILE</button>
-    </section>
-    <div id="message" role="status">Welcome back, Alex. Your investigation starts here.</div>
-    <section id="dialog" class="dialog hidden">
-      <div class="dialog-head"><b id="dialogTitle">CASE FILE</b><button id="close">CLOSE ✕</button></div>
-      <p id="dialogText"></p><div id="dialogChoices"></div>
-    </section>
-  </main>
-  <footer>SHADOW CITY · MOBILE WEB BUILD · 0.1</footer>
-</div>
-<script type="module" src="game.js"></script>
+      <div class="actions"><button id="sprint">RUN</button><button id="interact">INVESTIGATE</button><button id="camera">CAMERA</button></div>
+    </div>
+    <div class="reticle-note" id="reticle-note">Explore the streets and look for glowing evidence.</div>
+  </div>
+  <script type="module" src="./game.js"></script>
 </body>
 </html>

@@ -1,37 +1,24 @@
-# SHADOW CITY: THE LAST WITNESS
+# SHADOW CITY: THE LAST WITNESS — Build 0.2
 
-A mobile-friendly 3D browser-game starter built with Three.js.
+A mobile-friendly Three.js open-world mystery prototype. This is a visual/gameplay upgrade, not a commercial-scale GTA-like production.
 
-## Files
-- `index.html` — game layout and HUD
-- `style.css` — responsive mobile interface
-- `game.js` — Three.js world, player, vehicle, clues and mission logic
-- `manifest.webmanifest` — installable web-app metadata
-- `sw.js` — basic offline cache for local project files
-
-## Run it
-This project uses JavaScript ES modules, so it must be served from a web server (not opened as a local file).
-
-1. Upload these files to a static host such as GitHub Pages or Netlify.
-2. Open the published HTTPS URL on your iPhone or Android phone.
-3. On iPhone, use Safari > Share > Add to Home Screen to install the web app.
-4. On Android, use Chrome > menu > Install app / Add to Home screen.
-
-Three.js is loaded from jsDelivr, so the first launch requires an internet connection.
+## What's new
+- Procedurally generated fictional American downtown with a road grid, varied skyscrapers, window bands, trees and street lamps.
+- Third-person and first-person camera toggle.
+- Touch controls, keyboard controls, sprinting and investigation interaction.
+- Three glowing evidence locations with mission progress.
+- Real-time lighting, fog, shadows and cinematic tone mapping.
+- Responsive HUD designed for phone landscape play.
 
 ## Controls
-- Direction buttons: move
-- Investigate: collect clues, speak to informant, inspect warehouse
-- Sprint: toggle faster movement
-- Enter vehicle: near the car, then drive
+- WASD / arrow keys: move
+- Shift: sprint
+- V: switch first/third person
+- E: investigate nearby evidence
+- Mobile: directional pad, RUN, INVESTIGATE, CAMERA
 
-## Current prototype scope
-This is a 3D browser prototype, not a native AAA game. The city, character, car and missions are starter assets made from procedural geometry. It does not yet include production character animation, full vehicle physics, advanced NPC AI, save-game syncing, or native app-store packaging.
+## Publish on GitHub Pages
+Keep all files in the repository root. In Settings → Pages choose Deploy from a branch, `main`, `/ (root)`. Wait for deployment and reload the site.
 
-## Development roadmap
-1. Improve character model and animation.
-2. Add proper orbit camera and touch joystick.
-3. Add vehicle physics and traffic.
-4. Add dialogue trees, mission scripting and save system.
-5. Add optimized city assets, audio, post-processing and VFX.
-6. Package and test for Android and iOS.
+## Important
+The Three.js engine is loaded from jsDelivr, so the first load requires internet. This prototype uses procedural geometry and simple placeholder characters/cars; it does not yet contain licensed photorealistic assets, advanced vehicle physics, crowds, voice acting, or native app packaging. Test on a modern phone and use landscape orientation for the best experience.
