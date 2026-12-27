@@ -1,0 +1,10 @@
+{
+  "name": "Shadow City: The Last Witness",
+  "short_name": "Shadow City",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080e19",
+  "theme_color": "#080e19",
+  "orientation": "landscape",
+  "icons": []
+}

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#080e19">
+<title>SHADOW CITY — The Last Witness</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+  <header>
+    <div><div class="eyebrow">OPEN WORLD · CRIME THRILLER</div><h1>SHADOW CITY</h1><div class="sub">THE LAST WITNESS · PROTOTYPE 0.1</div></div>
+    <div class="level">LEVEL 01<br><b>ALEX CROSS</b></div>
+  </header>
+  <section class="stats">
+    <div><small>HEALTH</small><b id="health">100</b></div>
+    <div><small>CASH</small><b id="cash">$2,500</b></div>
+    <div><small>EVIDENCE</small><b id="evidence">0/3</b></div>
+    <div><small>WANTED</small><b id="wanted">☆☆☆☆☆</b></div>
+  </section>
+  <main>
+    <div id="scene-wrap">
+      <div id="scene"></div>
+      <div class="location" id="location">NIGHTFALL · DOWNTOWN</div>
+      <div class="clock">23:48</div>
+      <div class="scene-hint" id="sceneHint">Explore and find the glowing clues</div>
+    </div>
+    <section class="mission">
+      <small>ACTIVE OBJECTIVE</small>
+      <b id="objective">INVESTIGATE THE CRIME SCENE</b>
+      <p id="missionText">Find three pieces of evidence scattered across the district.</p>
+      <div class="progress"><span id="progress"></span></div>
+    </section>
+    <section class="controls">
+      <div class="pad">
+        <button data-dir="up" aria-label="Move forward">▲</button>
+        <button data-dir="left" aria-label="Move left">◀</button>
+        <button data-dir="down" aria-label="Move backward">▼</button>
+        <button data-dir="right" aria-label="Move right">▶</button>
+      </div>
+      <div class="actions">
+        <button class="primary" id="interact">INVESTIGATE</button>
+        <button id="vehicle">ENTER VEHICLE</button>
+        <button id="sprint">SPRINT: OFF</button>
+      </div>
+    </section>
+    <section class="tools">
+      <button id="map">MAP</button><button id="bag">EVIDENCE BAG</button><button id="case">CASE FILE</button>
+    </section>
+    <div id="message" role="status">Welcome back, Alex. Your investigation starts here.</div>
+    <section id="dialog" class="dialog hidden">
+      <div class="dialog-head"><b id="dialogTitle">CASE FILE</b><button id="close">CLOSE ✕</button></div>
+      <p id="dialogText"></p><div id="dialogChoices"></div>
+    </section>
+  </main>
+  <footer>SHADOW CITY · MOBILE WEB BUILD · 0.1</footer>
+</div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
